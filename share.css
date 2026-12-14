@@ -11,7 +11,15 @@ body {
 }
 body::before { content: ''; position: fixed; top: 0; bottom: 0; left: 36px; width: 2px; background: rgba(255,79,120,0.35); }
 main { position: relative; max-width: 520px; margin: 0 auto; padding: 16px 18px 40px; display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center; }
-#wordmark { width: 100%; height: 110px; display: block; }
+/* The app's home header: the palette (logo 8) and the rainbow wordmark (logo 10), from src/ui/logo.js. */
+.home-mark { display: flex; align-items: center; justify-content: center; gap: 4px; margin: 6px auto 4px; }
+.palette-logo { flex: 0 0 auto; transform: rotate(-8deg); animation: palette-bob 2.4s ease-in-out infinite; }
+@keyframes palette-bob { 50% { transform: rotate(-3deg) translateY(-3px); } }
+.logo-word { display: flex; font-family: Fredoka, system-ui, sans-serif; font-weight: 700; font-size: clamp(46px, 14vw, 72px); line-height: 1; letter-spacing: 0.01em; }
+.logo-word span { display: inline-block; -webkit-text-stroke: 9px var(--ink); paint-order: stroke fill; text-shadow: 0 4px 0 var(--ink);
+  transform: rotate(var(--r)); animation: letter-hop 3.2s var(--spring) infinite; animation-delay: calc(var(--i) * 0.12s); }
+@keyframes letter-hop { 0%, 70%, 100% { transform: rotate(var(--r)) translateY(0); } 78% { transform: rotate(var(--r)) translateY(-9px); } }
+@media (prefers-reduced-motion: reduce) { .palette-logo, .logo-word span { animation: none; } }
 h1, h2, .pill, .stat b, .btn, .speed { font-family: Fredoka, system-ui, sans-serif; }
 .pill { display: inline-block; padding: 6px 14px; border: 3px solid var(--ink); border-radius: var(--wobble); background: var(--yellow); font-weight: 600; transform: rotate(-1.5deg); }
 #card, #message { width: 100%; display: flex; flex-direction: column; gap: 14px; align-items: center; }

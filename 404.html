@@ -10,12 +10,16 @@
   <title>A Snoodle</title>
   <meta property="og:title" content="Look what I drew on Snoodle!">
   <meta property="og:description" content="One word a day. Five minutes to draw it. Then everyone votes.">
-  <link rel="icon" href="/favicon.png">
+  <meta property="og:image" content="https://snoodle.dev/icon-512.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="stylesheet" href="/share.css">
 </head>
 <body>
   <main>
-    <canvas id="wordmark" aria-label="Snoodle"></canvas>
+    <div id="mark"></div>
     <div id="card" hidden>
       <div class="pill" id="pill">Today’s word</div>
       <h1 id="prompt"></h1>
