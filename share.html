@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFF9EC">
+  <meta name="robots" content="noindex">
+  <title>A Snoodle</title>
+  <meta property="og:title" content="Look what I drew on Snoodle!">
+  <meta property="og:description" content="One word a day. Five minutes to draw it. Then everyone votes.">
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/share.css">
+</head>
+<body>
+  <main>
+    <canvas id="wordmark" aria-label="Snoodle"></canvas>
+    <div id="card" hidden>
+      <div class="pill" id="pill">Today’s word</div>
+      <h1 id="prompt"></h1>
+      <div class="art"><canvas id="art" width="880" height="880" aria-label="The drawing, replaying stroke by stroke"></canvas></div>
+      <div class="controls">
+        <button class="speed on" data-speed="fast">Fast</button>
+        <button class="speed" data-speed="slow">Slow</button>
+        <button class="speed" data-speed="real">Real time</button>
+        <button class="btn" id="replay">Replay</button>
+      </div>
+      <div class="palette" id="palette"></div>
+      <div class="stats">
+        <div class="stat"><b id="picks">0</b><span id="picks-label">hearts</span></div>
+        <div class="stat"><b id="views">0</b><span>views</span></div>
+        <div class="stat"><b id="place">–</b><span id="place-label">so far</span></div>
+      </div>
+      <div class="rank-line" id="rank-line"></div>
+      <div class="muted" id="expires"></div>
+    </div>
+    <div id="message" hidden>
+      <h2></h2>
+      <p class="muted"></p>
+    </div>
+    <div class="cta">
+      <b>One word a day. Five minutes to draw it.</b>
+      <span class="muted">Snoodle is coming soon to iPhone and Android.</span>
+    </div>
+  </main>
+  <script src="/share.js"></script>
+</body>
+</html>
