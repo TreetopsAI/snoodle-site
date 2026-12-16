@@ -640,8 +640,8 @@ h1, h2, h3, .btn, .pill, .title-sm, .the-word { font-family: Fredoka, 'Baloo 2',
 .shop-undo { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; }
 .shop-undo .tab:disabled { opacity: 0.4; }
 .shop-sub { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.shop-swatches { display: flex; gap: 8px; flex-wrap: wrap; }
-.swatch-btn { width: 38px; height: 38px; border-radius: 50%; border: 3px solid transparent; padding: 3px; background: none; cursor: pointer; }
+.shop-swatches { display: flex; gap: 6px; flex-wrap: wrap; }
+.swatch-btn { width: 36px; height: 36px; border-radius: 50%; border: 3px solid transparent; padding: 3px; background: none; cursor: pointer; }
 .swatch-btn.on { border-color: var(--ink, #2B2140); }
 .swatch { display: block; width: 100%; height: 100%; border-radius: 50%; border: 2px solid rgba(43,33,64,0.35); }
 
