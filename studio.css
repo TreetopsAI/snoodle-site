@@ -317,11 +317,11 @@ h1, h2, h3, .btn, .pill, .title-sm, .the-word { font-family: Fredoka, 'Baloo 2',
 }
 
 /* Print shop ------------------------------------------------------------------ */
-.shop-body { padding-bottom: 24px; }
+.shop-body { padding-bottom: 24px; overflow-anchor: none; }
 .shop-view { display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .shop-preview { width: 100%; max-width: 420px; aspect-ratio: 1; display: grid; place-items: center; background: #fff;
   border: 3px solid var(--ink); border-radius: 18px; overflow: hidden; }
-.shop-preview canvas { width: 100%; height: 100%; object-fit: contain; display: block; }
+.shop-preview > canvas { width: 100%; height: 100%; object-fit: contain; display: block; }
 .shop-row { display: flex; flex-direction: column; gap: 6px; }
 .shop-chips { flex-wrap: wrap; justify-content: flex-start; }
 .shop-flip { justify-content: center; }
@@ -633,7 +633,7 @@ h1, h2, h3, .btn, .pill, .title-sm, .the-word { font-family: Fredoka, 'Baloo 2',
 .stage-row .zoom-btn:disabled { opacity: 0.35; }
 
 /* Print shop: tee layout controls */
-.shop-tee { cursor: grab; touch-action: none; }
+.shop-tee { cursor: grab; }
 .shop-tee:active { cursor: grabbing; }
 .shop-size { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; }
 .shop-slider { flex: 1; accent-color: var(--pink); }
@@ -644,3 +644,19 @@ h1, h2, h3, .btn, .pill, .title-sm, .the-word { font-family: Fredoka, 'Baloo 2',
 .swatch-btn { width: 38px; height: 38px; border-radius: 50%; border: 3px solid transparent; padding: 3px; background: none; cursor: pointer; }
 .swatch-btn.on { border-color: var(--ink, #2B2140); }
 .swatch { display: block; width: 100%; height: 100%; border-radius: 50%; border: 2px solid rgba(43,33,64,0.35); }
+
+/* Tee preview: stays in view while you scroll the options. */
+.shop-view { position: sticky; top: 0; z-index: 3; background: var(--paper); padding: 6px 0; }
+.shop-preview { width: min(100%, 40vh); }
+.shop-stage { position: relative; width: 100%; height: 100%; }
+.shop-stage .shop-tee { width: 100%; height: 100%; object-fit: contain; display: block; touch-action: pan-y; }
+.shop-tools { position: absolute; top: 8px; left: 8px; display: flex; flex-direction: column; gap: 6px; }
+.shop-icon { width: 38px; height: 38px; border-radius: 50%; border: 2.5px solid var(--ink); background: #fff; font: 700 22px Fredoka, sans-serif; color: var(--ink); cursor: pointer; display: grid; place-items: center; padding: 0; }
+.shop-icon:disabled { opacity: 0.3; }
+.shop-switch { display: flex; align-items: center; gap: 10px; width: 100%; max-width: 420px; }
+.shop-thumbs { display: flex; gap: 6px; flex: none; }
+.shop-thumb { width: 52px; padding: 2px 2px 0; border: 2.5px solid rgba(43,33,64,0.25); border-radius: 12px; background: #fff; cursor: pointer; }
+.shop-thumb.on { border-color: var(--pink); }
+.shop-thumb-in { display: flex; flex-direction: column; align-items: center; }
+.shop-mini { width: 100%; height: auto; display: block; }
+.shop-thumb-label { font: 700 11px Fredoka, sans-serif; color: var(--ink); }
