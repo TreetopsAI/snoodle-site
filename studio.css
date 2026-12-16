@@ -631,3 +631,9 @@ h1, h2, h3, .btn, .pill, .title-sm, .the-word { font-family: Fredoka, 'Baloo 2',
 .stage-row .zoom-bar { position: static; padding-top: 2px; }
 .stage-row .zoom-btn { opacity: 1; }
 .stage-row .zoom-btn:disabled { opacity: 0.35; }
+
+/* Print shop: tee layout controls */
+.shop-tee { cursor: grab; touch-action: none; }
+.shop-tee:active { cursor: grabbing; }
+.shop-size { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; }
+.shop-slider { flex: 1; accent-color: var(--pink); }
